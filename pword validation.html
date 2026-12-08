@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Password Verification Form</title>
+  <script>
+    
+    const correctUser = "Aritra";
+    const correctPass = "12345";
+
+    function verifyPassword() {
+      let user = document.getElementById("username").value;
+      let pass = document.getElementById("password").value;
+
+      if (user === correctUser && pass === correctPass) {
+        document.getElementById("result").innerText = " Login Successful";
+      } else {
+        document.getElementById("result").innerText = " Invalid Username or Password";
+      }
+      return false; 
+    }
+  </script>
+</head>
+<body>
+  <h2>Password Verification Form</h2>
+
+  <form onsubmit="return verifyPassword()">
+    <table border="1" cellpadding="8" cellspacing="0">
+      <tr>
+        <td>Username:</td>
+        <td><input type="text" id="username" required></td>
+      </tr>
+      <tr>
+        <td>Password:</td>
+        <td><input type="password" id="password" required></td>
+      </tr>
+      <tr>
+        <td colspan="2" style="text-align:center;">
+          <input type="submit" value="Login">
+          <input type="reset" value="Clear">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+  <p id="result"></p>
+
+  
+</body>
+</html>

@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>Calculator</title>
+<script type="text/javascript">
+function ADD()
+{
+	var a,b,p,o;
+	p=0;
+	a=parseFloat(document.f1.n1.value);
+	b=parseFloat(document.f1.n2.value);
+	o=document.f1.oper.value;
+	if(o=="add")
+	{
+		p=a+b;
+		document.getElementById("result").value=p;
+        }
+        	}
+	
+}
+</script>
+</head>
+<body>
+<center>
+<form name="f1">
+<table border="01">
+<tr><td>Enter the first number</td>
+    <td><input type="text" name="n1"></td></tr>
+<tr><td>Enter the second number</td>
+    <td><input type="text" name="n2"></td></tr>
+<tr><td colspan="2"><center>
+<BUTTON value="add" onclick="ADD()" >Addition</BUTTON>
+</td></tr>
+<B>
+<tr><td>Result</td>
+<td><input type="text" id="result"></td></tr>
+</table>
+</form>
+</center>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<html>
+<head>
+  <title>Calculator</title>
+  <script type="text/javascript">
+    function ans()
+    {
+      var a, b, p;
+      p = 0;
+      a = parseFloat(document.forms.f1.n1.value);
+      b = parseFloat(document.forms.f1.n2.value);
+
+      p = a + b;
+
+      document.getElementById("result").value = p;
+    }
+  </script>
+</head>
+<body>
+  <center>
+    <form name="f1">
+      <table border="1">
+        <tr>
+          <td>Enter the first number</td>
+          <td><input type="text" name="n1"></td>
+        </tr>
+        <tr>
+          <td>Enter the second number</td>
+          <td><input type="text" name="n2"></td>
+        </tr>
+        <tr>
+          <td colspan="2"><center>
+            <input type="button" value="Add" onclick="ans()">
+          </center></td>
+        </tr>
+        <tr>
+          <td>Result</td>
+          <td><input type="text" id="result" disabled></td>
+        </tr>
+      </table>
+    </form>
+  </center>
+</body>
+</html>
